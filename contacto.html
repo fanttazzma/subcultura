@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Subcultura Gótica y Metalera</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            background-color: #0a0a0a;
+            color: #ccc;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #1a1a1a;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #660000;
+        }
+        h1 {
+            color: #990000;
+            margin: 0;
+            font-size: 2.5em;
+        }
+        nav {
+            background-color: #222;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #cc0000;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #111;
+            border: 1px solid #333;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border: 2px solid #444;
+            margin: 15px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: #1a1a1a;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #330000;
+            color: #ccc;
+        }
+        tr:nth-child(even) {
+            background-color: #151515;
+        }
+        .table-link {
+            color: #cc6666;
+            text-decoration: none;
+        }
+        .table-link:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 10px;
+            background-color: #1a1a1a;
+            border-top: 1px solid #333;
+        }
+        
+        /* Estilos del formulario */
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #cc6666;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            background-color: #222;
+            border: 1px solid #333;
+            color: #ccc;
+            font-family: 'Times New Roman', serif;
+        }
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: #990000;
+        }
+        button {
+            background-color: #330000;
+            color: #ccc;
+            border: none;
+            padding: 12px 20px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #990000;
+        }
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Contacto</h1>
+        <p>Únete a la comunidad oscura</p>
+    </header>
+    
+    <nav>
+        <a href="index.html">Historia</a>
+        <a href="musica.html">Música</a>
+        <a href="estetica.html">Estética</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+    
+    <div class="container">
+        <h2>Formulario de Contacto</h2>
+        <p>¿Eres parte de la subcultura gótica o metalera? ¿Quieres compartir tus experiencias, hacer preguntas o conectarte con otros miembros de la comunidad? Completa el siguiente formulario y nos pondremos en contacto contigo.</p>
+        
+        <div class="form-container">
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="asunto">Asunto:</label>
+                    <select id="asunto" name="asunto" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="pregunta">Pregunta sobre la subcultura</option>
+                        <option value="evento">Información sobre eventos</option>
+                        <option value="colaboracion">Propuesta de colaboración</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="intereses">Intereses (selecciona al menos uno):</label>
+                    <select id="intereses" name="intereses" multiple size="3">
+                        <option value="goth">Cultura Gótica</option>
+                        <option value="metal">Metal</option>
+                        <option value="moda">Moda alternativa</option>
+                    </select>
+                </div>
+                
+                <button type="submit">Enviar mensaje</button>
+            </form>
+        </div>
+        
+        <h3>Tabla de Enlaces a las Páginas Relacionadas</h3>
+        <table>
+            <tr>
+                <th>Página</th>
+                <th>Descripción</th>
+                <th>Enlace</th>
+            </tr>
+            <tr>
+                <td>Página Principal</td>
+                <td>Conoce los orígenes y desarrollo de la subcultura</td>
+                <td><a href="index.html" class="table-link">Ir a Historia</a></td>
+            </tr>
+            <tr>
+                <td>Música Gótica y Metalera</td>
+                <td>Explora los géneros, bandas y festivales más importantes</td>
+                <td><a href="musica.html" class="table-link">Ir a Música</a></td>
+            </tr>
+            <tr>
+                <td>Estética Gótica</td>
+                <td>Descubre la moda, simbolismo y elementos visuales de la cultura</td>
+                <td><a href="estetica.html" class="table-link">Ir a Estética</a></td>
+            </tr>
+            <tr>
+                <td>Página de Contacto</td>
+                <td>Volver al formulario de contacto</td>
+                <td><a href="contacto.html" class="table-link">Quedarse aquí</a></td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
